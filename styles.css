@@ -1912,21 +1912,25 @@ section[id] {
 }
 
 @media (max-width: 440px) {
+  .nav-wrapper {
+    padding: 0 8px;
+  }
+
   .nav-pill-shell {
-    gap: 6px;
-    padding: 4px 4px 4px 12px;
+    gap: 5px;
+    padding: 4px 4px 4px 10px;
   }
 
   .nav-brand-static {
-    font-size: 0.61rem;
-    letter-spacing: 0.08em;
+    font-size: 0.56rem;
+    letter-spacing: 0.06em;
   }
 
   .gooey-nav {
-    --gn-pad: 3px;
+    --gn-pad: 2px;
     --gn-gap: 0px;
-    --gn-font: 11px;
-    --gn-x: 8px;
+    --gn-font: 10.5px;
+    --gn-x: 6.5px;
     --gn-y: 6px;
   }
 

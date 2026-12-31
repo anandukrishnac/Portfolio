@@ -254,10 +254,20 @@ document.addEventListener("DOMContentLoaded", () => {
   checkReveals();
 
   /* -----------------------------------------------------------------------
-     4. Static ANANDU Brand + GooeyNav on Work / About / Experience / Contact
+     4. Static ANANDU Brand (Refresh + Scroll Top) + GooeyNav Links
      ----------------------------------------------------------------------- */
+  const brandBtn = document.getElementById("brandHomeRefresh");
+  brandBtn?.addEventListener("click", (e) => {
+    e.preventDefault();
+    if ("scrollRestoration" in history) {
+      history.scrollRestoration = "manual";
+    }
+    window.scrollTo(0, 0);
+    window.location.replace(window.location.pathname + window.location.search);
+  });
+
   const gooeyEl = document.getElementById("gooeyNavLinks");
-  const navSectionIds = ["projects", "profile", "experience", "contact"];
+  const navSectionIds = ["top", "projects", "profile", "experience", "contact"];
   const trackedSections = navSectionIds.map((id) => document.getElementById(id)).filter(Boolean);
   let manualNavLockUntil = 0;
 
@@ -265,6 +275,7 @@ document.addEventListener("DOMContentLoaded", () => {
     gooeyEl && typeof window.mountGooeyNav === "function"
       ? window.mountGooeyNav(gooeyEl, {
           items: [
+            { label: "Home", href: "#top" },
             { label: "Work", href: "#projects" },
             { label: "About", href: "#profile" },
             { label: "Experience", href: "#experience" },
