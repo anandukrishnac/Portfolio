@@ -1,0 +1,543 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Anandu Krishna C — Data Analyst Portfolio</title>
+  <meta
+    name="description"
+    content="Portfolio of Anandu Krishna C, Data Analyst Trainee and BSc Computer Science graduate specializing in Excel, SQL (PostgreSQL & MySQL), Python, and Power BI."
+  />
+
+  <!-- Google Fonts: Editorial Serif + Geometric Sans + Technical Monospace -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Fixed full-viewport WebGL2 LightRays background -->
+  <div id="lightRaysBg" class="light-rays-bg light-rays" aria-hidden="true">
+    <canvas class="light-rays__canvas"></canvas>
+  </div>
+
+  <!-- Subtle architectural paper-grain overlay -->
+  <div class="grain-overlay" aria-hidden="true"></div>
+
+  <!-- Refined custom cursor dot (desktop pointer only) -->
+  <div class="cursor-dot" aria-hidden="true"></div>
+
+  <!-- Floating Navbar: static ANANDU brand + GooeyNav on Work/About/Experience/Contact -->
+  <header class="nav-wrapper">
+    <div class="nav-pill-shell" id="floatingNav">
+      <span class="gooey-nav__rim" aria-hidden="true"></span>
+      <a href="#top" class="nav-brand-static" aria-label="Scroll to top">ANANDU</a>
+      <nav class="gooey-nav gooey-nav--md" id="gooeyNavLinks" aria-label="Primary Navigation"></nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- ==================== HERO SECTION (LIGHT PAPER CARD) ==================== -->
+    <section class="hero-card" id="top">
+      <div class="hero-inner">
+        <div class="hero-topbar">
+          <div class="hero-status">
+            <span class="mono-muted">DATA ANALYST</span>
+          </div>
+          <div class="hero-location">
+            <span class="mono-muted">KOZHIKODE</span>
+          </div>
+        </div>
+
+        <div class="hero-center">
+          <p class="hero-eyebrow">[ DATA ANALYTICS &amp; BUSINESS INTELLIGENCE ]</p>
+          <h1 class="hero-title">
+            <span class="reveal-line">Anandu</span>
+            <span class="reveal-line">Krishna C</span>
+          </h1>
+          <p class="hero-sub">
+            Turning raw datasets into clear, actionable insights with Excel, SQL, Python &amp; Power BI.
+          </p>
+        </div>
+
+        <div class="hero-bottombar">
+          <div class="hero-focus">
+            <span class="focus-role" id="focusRole">Data Analyst Trainee</span>
+          </div>
+          <a href="#projects" class="scroll-cue">
+            <span>SCROLL TO EXPLORE</span>
+            <span class="scroll-arrow" aria-hidden="true">↓</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== SECTION 01: PROJECTS (DARK CANVAS) ==================== -->
+    <section class="dark-section projects-section" id="projects">
+      <div class="section-container">
+        <div class="section-eyebrow-bar">
+          <span class="eyebrow-index">01</span>
+          <span class="eyebrow-label">ARCHIVE &amp; ANALYTICS</span>
+        </div>
+
+        <h2 class="section-heading section-heading-light reveal">My Works.</h2>
+
+        <!-- Asymmetric Editorial Grid: 2 wide top cards + 2-col/1-col bottom row -->
+        <div class="projects-grid">
+          <!-- Project 01: Sales Analysis Dashboard -->
+          <article class="project-card project-card-wide reveal" data-project="sales" tabindex="0" role="button" aria-label="Open Sales Analysis Dashboard case study">
+            <div class="project-bg">
+              <img src="assets/project-sales.jpg" alt="" loading="lazy" />
+              <div class="project-scrim"></div>
+            </div>
+            <div class="project-content">
+              <div class="project-top">
+                <div class="project-meta">
+                  <span class="project-num">01</span>
+                  <span class="project-dash">—</span>
+                  <span class="project-cat">REVENUE &amp; CUSTOMER INSIGHTS</span>
+                </div>
+                <div class="project-actions">
+                  <span class="icon-btn" aria-hidden="true" title="View case study">
+                    <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M7 17L17 7M9 7h8v8"/>
+                    </svg>
+                  </span>
+                </div>
+              </div>
+              <div class="project-bottom">
+                <h3 class="project-title">Sales Analysis Dashboard</h3>
+                <p class="project-desc">
+                  Analyzed 1,000 orders to identify revenue, sales trends, and customer spending patterns. Built an interactive Excel dashboard with Pivot Tables, charts, and slicers across occasions, categories, products, months, and cities.
+                </p>
+                <div class="pill-row">
+                  <span class="tech-pill">EXCEL</span>
+                  <span class="tech-pill">PIVOT TABLES</span>
+                  <span class="tech-pill">POWER QUERY</span>
+                  <span class="tech-pill">DAX</span>
+                  <span class="tech-pill">CHARTS</span>
+                  <span class="tech-pill">SLICERS</span>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 02: Employee Attendance Dashboard -->
+          <article class="project-card project-card-wide reveal" data-project="attendance" tabindex="0" role="button" aria-label="Open Employee Attendance Dashboard case study">
+            <div class="project-bg">
+              <img src="assets/project-attendance.jpg" alt="" loading="lazy" />
+              <div class="project-scrim"></div>
+            </div>
+            <div class="project-content">
+              <div class="project-top">
+                <div class="project-meta">
+                  <span class="project-num">02</span>
+                  <span class="project-dash">—</span>
+                  <span class="project-cat">WORKFORCE KPI TRACKING</span>
+                </div>
+                <div class="project-actions">
+                  <span class="icon-btn" aria-hidden="true" title="View case study">
+                    <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M7 17L17 7M9 7h8v8"/>
+                    </svg>
+                  </span>
+                </div>
+              </div>
+              <div class="project-bottom">
+                <h3 class="project-title">Employee Attendance Dashboard</h3>
+                <p class="project-desc">
+                  Cleaned and transformed employee attendance data using Power Query, then developed DAX-powered KPI dashboards tracking attendance rate, absence rate, late check-ins, average check-in/out times, and work hours.
+                </p>
+                <div class="pill-row">
+                  <span class="tech-pill">POWER BI</span>
+                  <span class="tech-pill">POWER QUERY</span>
+                  <span class="tech-pill">DAX</span>
+                  <span class="tech-pill">DATA MODELING</span>
+                  <span class="tech-pill">KPI TRACKING</span>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 03: Online Bookstore Data Analysis (spans 2/3 of bottom row on desktop) -->
+          <article class="project-card project-card-sql reveal" data-project="bookstore" tabindex="0" role="button" aria-label="Open Online Bookstore Data Analysis case study">
+            <div class="project-bg">
+              <img src="assets/project-bookstore.jpg" alt="" loading="lazy" />
+              <div class="project-scrim"></div>
+            </div>
+            <div class="project-content">
+              <div class="project-top">
+                <div class="project-meta">
+                  <span class="project-num">03</span>
+                  <span class="project-dash">—</span>
+                  <span class="project-cat">RELATIONAL SQL ANALYTICS</span>
+                </div>
+                <div class="project-actions">
+                  <span class="icon-btn" aria-hidden="true" title="View case study">
+                    <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M7 17L17 7M9 7h8v8"/>
+                    </svg>
+                  </span>
+                </div>
+              </div>
+              <div class="project-bottom">
+                <h3 class="project-title">Online Bookstore Data Analysis</h3>
+                <p class="project-desc">
+                  Queried Books, Customers, and Orders tables in PostgreSQL using JOINs, GROUP BY, HAVING, aggregate functions, and subqueries to evaluate sales revenue, customer behavior, book popularity, genre-wise sales, and inventory levels.
+                </p>
+                <div class="pill-row">
+                  <span class="tech-pill">POSTGRESQL</span>
+                  <span class="tech-pill">JOINS</span>
+                  <span class="tech-pill">GROUP BY</span>
+                  <span class="tech-pill">HAVING</span>
+                  <span class="tech-pill">SUBQUERIES</span>
+                  <span class="tech-pill">AGGREGATES</span>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 04: Connect & More on LinkedIn -->
+          <div class="project-card project-card-cta reveal">
+            <div class="project-content">
+              <div class="project-top">
+                <div class="project-meta">
+                  <span class="project-num">04</span>
+                  <span class="project-dash">—</span>
+                  <span class="project-cat">NETWORK &amp; CREDENTIALS</span>
+                </div>
+                <a
+                  href="https://www.linkedin.com/in/anandu-krishna-c"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="icon-btn"
+                  aria-label="Open LinkedIn profile"
+                >
+                  <svg viewBox="0 0 24 24" width="15" height="15" fill="currentColor">
+                    <path d="M19 3A2 2 0 0 1 21 5v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77Z"/>
+                  </svg>
+                </a>
+              </div>
+              <div class="project-bottom">
+                <h3 class="project-title">More on LinkedIn.</h3>
+                <p class="project-desc">
+                  Follow my ongoing data analytics work, dashboard walkthroughs, and SQL &amp; Python projects — or review my printable curriculum vitae.
+                </p>
+                <div class="cta-links-stack">
+                  <a
+                    href="https://www.linkedin.com/in/anandu-krishna-c"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="cta-primary-btn"
+                  >
+                    <span>Visit @anandu-krishna-c</span>
+                    <span aria-hidden="true">→</span>
+                  </a>
+                  <a href="assets/Anandu_Krishna_C_CV.pdf" target="_blank" rel="noopener noreferrer" class="cta-secondary-link">
+                    Download CV (PDF) →
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== SECTION 02: ABOUT & STACK (LIGHT PAPER CARD) ==================== -->
+    <section class="paper-section" id="profile">
+      <div class="section-container">
+        <div class="section-eyebrow-bar light-bar">
+          <span class="eyebrow-index">02</span>
+          <span class="eyebrow-label">BIOGRAPHY &amp; CAPABILITIES</span>
+        </div>
+
+        <h2 class="section-heading section-heading-giant reveal">
+          About<br />Me.
+        </h2>
+
+        <!-- 02.1 WHO AM I -->
+        <div class="about-block reveal">
+          <p class="about-sub-label">02.1 &nbsp;WHO AM I</p>
+          <p class="about-lead">
+            I am <strong>Anandu Krishna C</strong> — a Data Analyst Trainee and BSc Computer Science graduate with hands-on experience in data cleaning, exploratory data analysis, dashboards, and reporting using Excel, SQL, Python, and Power BI.
+          </p>
+          <p class="about-body">
+            Currently working as a Data Analyst Trainee at <strong>Febno Technologies</strong> while pursuing a Skill Diploma in Data Analytics at <strong>Techno Dot Academy of R&amp;D&amp;I</strong>, following my BSc Computer Science degree from the <strong>University of Calicut</strong>.
+          </p>
+        </div>
+
+        <!-- 02.2 ANALYTICAL STACK & CAPABILITIES (CIRCULAR GALLERY) -->
+        <div class="about-block reveal">
+          <p class="about-sub-label">02.2 &nbsp;ANALYTICAL STACK &amp; CAPABILITIES</p>
+          <p class="about-body about-stack-intro">
+            Skilled across the end-to-end analytics pipeline — from data cleaning, transformation, and relational SQL querying to statistical exploration, KPI modeling, and interactive business intelligence dashboards.
+          </p>
+          <p class="gallery-hint">DRAG OR SWIPE TO EXPLORE &nbsp;·&nbsp; CLICK A CARD TO EXPAND &nbsp;·&nbsp; ARROW KEYS SUPPORTED</p>
+        </div>
+
+        <div class="stack-gallery-shell reveal">
+          <div id="stackCircularGallery" class="stack-circular-gallery"></div>
+        </div>
+
+        <!-- 02.3 ANALYTICAL PHILOSOPHY -->
+        <div class="about-block reveal">
+          <p class="about-sub-label">02.3 &nbsp;HOW I WORK</p>
+          <p class="about-body">
+            Every reliable insight starts with clean, well-understood data. I approach problems by validating inputs first, structuring relational queries for clarity and accuracy, exploring distributions and trends systematically, and distilling the findings into focused dashboards that help stakeholders make confident decisions.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== SECTION 03: EXPERIENCE & EDUCATION (DARK TIMELINE) ==================== -->
+    <section class="dark-section experience-section" id="experience">
+      <div class="section-container">
+        <div class="section-eyebrow-bar">
+          <span class="eyebrow-index">03</span>
+          <span class="eyebrow-label">TIMELINE &amp; ACADEMIC TRACK</span>
+        </div>
+
+        <h2 class="section-heading section-heading-light reveal">Experience.</h2>
+
+        <div class="timeline-wrapper" id="timelineWrapper">
+          <!-- Curved SVG vertical timeline track -->
+          <div class="timeline-rail" aria-hidden="true">
+            <svg class="timeline-svg" viewBox="0 0 80 860" preserveAspectRatio="none">
+              <path
+                class="timeline-path-bg"
+                d="M 40 0 C 66 130, 14 250, 42 380 C 68 500, 16 620, 40 740 C 50 795, 42 830, 40 860"
+                fill="none"
+                stroke="rgba(255,255,255,0.12)"
+                stroke-width="1.5"
+              />
+              <path
+                class="timeline-path-active"
+                id="timelinePathActive"
+                d="M 40 0 C 66 130, 14 250, 42 380 C 68 500, 16 620, 40 740 C 50 795, 42 830, 40 860"
+                fill="none"
+                stroke="rgba(246,246,242,0.85)"
+                stroke-width="1.5"
+              />
+            </svg>
+            <span class="timeline-dot" id="timelineDot"></span>
+          </div>
+
+          <div class="timeline-items">
+            <!-- Milestone 01 -->
+            <article class="milestone-card reveal">
+              <div class="milestone-header">
+                <div>
+                  <p class="milestone-tag">MILESTONE 01 &nbsp;·&nbsp; EXPERIENCE</p>
+                  <h3 class="milestone-role">Data Analyst Trainee</h3>
+                  <p class="milestone-org">Febno Technologies &nbsp;•&nbsp; Malappuram, Kerala</p>
+                </div>
+                <span class="milestone-date">06/2026 – Present</span>
+              </div>
+              <ul class="milestone-list">
+                <li>Analyze, clean, and transform datasets using Excel, SQL, and Python.</li>
+                <li>Perform exploratory data analysis (EDA) to identify trends and analyze KPIs.</li>
+                <li>Develop interactive Power BI dashboards to present actionable business insights.</li>
+                <li>Write SQL queries using joins, CTEs, subqueries, and window functions.</li>
+              </ul>
+            </article>
+
+            <!-- Milestone 02 -->
+            <article class="milestone-card reveal">
+              <div class="milestone-header">
+                <div>
+                  <p class="milestone-tag">MILESTONE 02 &nbsp;·&nbsp; EDUCATION</p>
+                  <h3 class="milestone-role">Skill Diploma in Data Analytics</h3>
+                  <p class="milestone-org">Techno Dot Academy of R&amp;D&amp;I &nbsp;•&nbsp; Malappuram, Kerala</p>
+                </div>
+                <span class="milestone-date">06/2026 – Present</span>
+              </div>
+              <ul class="milestone-list">
+                <li>Intensive practical training across Advanced Excel, PostgreSQL, MySQL, Python, and Power BI.</li>
+                <li>Applied project work covering data cleaning, DAX modeling, dashboard storytelling, and KPI evaluation.</li>
+              </ul>
+            </article>
+
+            <!-- Milestone 03 -->
+            <article class="milestone-card reveal">
+              <div class="milestone-header">
+                <div>
+                  <p class="milestone-tag">MILESTONE 03 &nbsp;·&nbsp; EDUCATION</p>
+                  <h3 class="milestone-role">BSc Computer Science</h3>
+                  <p class="milestone-org">University of Calicut &nbsp;•&nbsp; Kozhikode, Kerala</p>
+                </div>
+                <span class="milestone-date">2023 – 2026</span>
+              </div>
+              <ul class="milestone-list">
+                <li>Built a strong computer science foundation in relational databases, structured logic, and analytical problem solving.</li>
+                <li>Graduated in Kozhikode, Kerala with a focus transitioning into applied data analytics and business intelligence.</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== SECTION 04: CONTACT & FOOTER ==================== -->
+    <section class="dark-section contact-section" id="contact">
+      <div class="section-container contact-container">
+        <div class="section-eyebrow-bar">
+          <span class="eyebrow-index">04</span>
+          <span class="eyebrow-label">DIRECT INQUIRIES &amp; COLLABORATION</span>
+        </div>
+
+        <div class="contact-center reveal">
+          <h2 class="section-heading section-heading-light contact-heading">Let's Connect.</h2>
+
+          <p class="contact-label">DIRECT EMAIL LINE:</p>
+          <div class="email-row">
+            <a href="mailto:anandukrishnacnandu@gmail.com" class="contact-email">
+              anandukrishnacnandu@gmail.com
+            </a>
+            <button
+              type="button"
+              class="copy-btn"
+              id="copyEmailBtn"
+              aria-label="Copy email address"
+              title="Copy email address"
+            >
+              <svg class="copy-icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="9" y="9" width="13" height="13" rx="2"/>
+                <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/>
+              </svg>
+              <span class="copy-toast" id="copyToast" role="status" aria-live="polite">Copied!</span>
+            </button>
+          </div>
+
+          <div class="contact-chips">
+            <button type="button" class="contact-chip contact-chip-primary" id="openMessageBtn">
+              <svg class="chip-icon" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <line x1="22" y1="2" x2="11" y2="13"/>
+                <polygon points="22 2 15 22 11 13 2 9 22 2"/>
+              </svg>
+              <span>Send Message</span>
+            </button>
+
+            <a href="tel:+916282479051" class="contact-chip">
+              <svg class="chip-icon icon-emerald" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+              </svg>
+              <span>+91 62824 79051</span>
+            </a>
+
+            <a
+              href="https://www.linkedin.com/in/anandu-krishna-c"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="contact-chip"
+            >
+              <svg class="chip-icon icon-sky" viewBox="0 0 24 24" width="15" height="15" fill="currentColor">
+                <path d="M19 3A2 2 0 0 1 21 5v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77Z"/>
+              </svg>
+              <span>LinkedIn</span>
+            </a>
+
+            <a href="assets/Anandu_Krishna_C_CV.pdf" target="_blank" rel="noopener noreferrer" download="Anandu_Krishna_C_CV.pdf" class="contact-chip">
+              <svg class="chip-icon icon-amber" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+                <polyline points="7 10 12 15 17 10"/>
+                <line x1="12" y1="15" x2="12" y2="3"/>
+              </svg>
+              <span>Curriculum Vitae</span>
+            </a>
+          </div>
+        </div>
+
+        <footer class="site-footer">
+          <div class="footer-rule"></div>
+          <div class="footer-bottom">
+            <span class="footer-copy">© 2026 ANANDU KRISHNA C</span>
+            <a href="#top" class="back-top-btn">
+              <span>BACK TO TOP</span>
+              <span class="back-top-arrow" aria-hidden="true">↑</span>
+            </a>
+            <span class="footer-loc">KOZHIKODE, KERALA</span>
+          </div>
+        </footer>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================== CASE STUDY MODAL ==================== -->
+  <div class="modal-backdrop" id="projectModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-panel">
+      <button type="button" class="modal-close" id="modalClose" aria-label="Close case study">
+        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
+          <path d="M18 6L6 18M6 6l12 12"/>
+        </svg>
+      </button>
+
+      <div class="modal-body" id="modalBody">
+        <!-- Populated dynamically by script.js -->
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== SEND MESSAGE MODAL ==================== -->
+  <div class="modal-backdrop" id="messageModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="messageModalTitle">
+    <div class="modal-panel message-modal-panel">
+      <button type="button" class="modal-close" id="messageModalClose" aria-label="Close message dialog">
+        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
+          <path d="M18 6L6 18M6 6l12 12"/>
+        </svg>
+      </button>
+
+      <p class="modal-eyebrow">DIRECT MESSAGE &nbsp;·&nbsp; TO ANANDU KRISHNA C</p>
+      <h2 class="modal-title" id="messageModalTitle">Send a Message.</h2>
+      <p class="modal-summary message-modal-sub">
+        Your message will open pre-filled in your email app addressed to <strong>anandukrishnacnandu@gmail.com</strong>.
+      </p>
+
+      <form id="contactMessageForm" class="contact-form">
+        <div class="form-row-two">
+          <label class="form-field">
+            <span class="form-label">YOUR NAME</span>
+            <input type="text" id="msgName" name="name" placeholder="Jane Doe" required autocomplete="name" />
+          </label>
+          <label class="form-field">
+            <span class="form-label">YOUR EMAIL</span>
+            <input type="email" id="msgEmail" name="email" placeholder="jane@company.com" required autocomplete="email" />
+          </label>
+        </div>
+
+        <label class="form-field">
+          <span class="form-label">SUBJECT</span>
+          <input type="text" id="msgSubject" name="subject" placeholder="Data Analyst Opportunity / Collaboration" />
+        </label>
+
+        <label class="form-field">
+          <span class="form-label">MESSAGE</span>
+          <textarea id="msgBody" name="message" rows="5" placeholder="Write your message here..." required></textarea>
+        </label>
+
+        <div class="form-actions">
+          <button type="submit" class="cta-primary-btn form-submit-btn">
+            <span>Open in Email &amp; Send</span>
+            <span aria-hidden="true">→</span>
+          </button>
+          <button type="button" class="contact-chip form-copy-btn" id="copyMessageDraftBtn">
+            Copy Message
+          </button>
+        </div>
+
+        <p class="form-status" id="messageFormStatus" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+  </div>
+
+  <script src="light-rays.js"></script>
+  <script src="circular-gallery.js"></script>
+  <script src="star-border.js"></script>
+  <script src="gooey-nav.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
